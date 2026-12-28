@@ -4,6 +4,7 @@ import requests
 # Dummy GitHub Details
 # -----------------------------
 GITHUB_TOKEN = "ghp_dummy1234567890abcdef"
+Password=Abc1234@
 OWNER = "contoso-security"
 REPO = "sample-application"
 
